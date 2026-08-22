@@ -1,4 +1,3 @@
-```markdown
 # Cheque Amount Recognition Project
 
 This project focuses on recognizing the written amount on bank cheques using a multi-stage deep learning pipeline. The goal is to accurately extract the amount from cheque images, even with variations in handwriting and cheque layouts.
@@ -80,4 +79,4 @@ login(token=HF_TOKEN, add_to_git_credential=False)
 ```
 
 The notebook provides a complete walk-through from data loading and preprocessing to model training, evaluation, and latent space analysis. You can execute the cells sequentially to reproduce the results.
-```
+
