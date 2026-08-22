@@ -1,0 +1,1 @@
+# cheque_amount_recognizer
